@@ -1,0 +1,1 @@
+# Sum-with-no-arguments-and-no-return-value-in-c
